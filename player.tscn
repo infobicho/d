@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b2qhxdrnviyqf"]
+
+[ext_resource type="Script" path="res://scripts/player/player_controller.gd" id="1_ctrl"]
+
+[node name="player" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_ctrl")
